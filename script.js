@@ -1,5 +1,5 @@
-const SUPABASE_URL = 'https://wngtzmvbfngyfgwegzpw.supabase.co';
-const SUPABASE_KEY = 'sb_publishable_ukHfUsFNbNf_-GN0ZVr32A_wkeyCJaW';
+const SUPABASE_URL = 'Coloque sua URL';
+const SUPABASE_KEY = 'Coloque sua KEY';
 const _supabase = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
 let dadosEnderecoGlobal = null;
