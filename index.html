@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetDelivery - Amigo Fiel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🐾 PetDelivery Cadastro</h1>
+        
+        <form id="formCadastro">
+            <input type="text" id="nome" placeholder="Nome do Cliente" required>
+            <input type="text" id="telefone" placeholder="Telefone" required>
+            <div class="cep-group">
+                <input type="text" id="cep" placeholder="CEP (Apenas RJ)" maxlength="8" required>
+                <button type="button" id="btnValidar">Validar CEP</button>
+            </div>
+            
+            <div id="enderecoInfo" class="hidden">
+                <p id="txtEndereco"></p>
+                <<label for="servico">Selecione o Serviço:</label>
+                
+<select id="servico">
+    <optgroup label="Estética">
+        <option value="Banho">Banho</option>
+        <option value="Tosa Higiênica">Tosa Higiênica</option>
+        <option value="Tosa Completa">Tosa Completa</option>
+        <option value="Corte de Unha">Corte de Unha</option>
+        <option value="Hidratação">Hidratação</option>
+    </optgroup>
+    <optgroup label="Saúde">
+        <option value="Consulta Veterinária">Consulta Veterinária</option>
+        <option value="Aplicação de Vacina">Aplicação de Vacina</option>
+        <option value="Limpeza de Ouvido">Limpeza de Ouvido</option>
+    </optgroup>
+    <optgroup label="Outros">
+        <option value="Dog Walker">Passeio (Dog Walker)</option>
+        <option value="Pet Sitting">Pet Sitting (Visita)</option>
+    </optgroup>
+</select>
+                <button type="submit" id="btnSalvar">Concluir Cadastro e Agendamento</button>
+            </div>
+        </form>
+
+        <hr>
+        <h2>Filtrar Agendamentos</h2>
+        <input type="text" id="filtroServico" placeholder="Filtrar por serviço (ex: Banho)">
+        <ul id="listaAgendamentos"></ul>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+</html>
